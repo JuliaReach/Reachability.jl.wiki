@@ -1,7 +1,7 @@
 ## Reachability Software Tools
  
 
-- Frehse, Goran, et al. <a name="frehse2011spaceex"> SpaceEx: Scalable verification of hybrid systems.</a> Computer Aided Verification. Springer Berlin/Heidelberg, 2011. [Pre-print here](https://s3.amazonaws.com/academia.edu.documents/30838603/10.1.1.225.5321.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1511186660&Signature=MwOZ%2FqNqAa5S54lZXRECHyLx27w%3D&response-content-disposition=inline%3B%20filename%3DSpaceEx_Scalable_verification_of_hybrid.pdf).
+- [SpaceEx: Scalable verification of hybrid systems.](#frehse2011spaceex) Frehse, Goran, et al. <a name="frehse2011spaceex"> </a> Computer Aided Verification. Springer Berlin/Heidelberg, 2011. [Pre-print here](https://s3.amazonaws.com/academia.edu.documents/30838603/10.1.1.225.5321.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1511186660&Signature=MwOZ%2FqNqAa5S54lZXRECHyLx27w%3D&response-content-disposition=inline%3B%20filename%3DSpaceEx_Scalable_verification_of_hybrid.pdf).
 
 ```latex
 @inproceedings{frehse2011spaceex,
