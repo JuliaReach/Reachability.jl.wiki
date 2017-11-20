@@ -1,0 +1,30 @@
+## Reachability Software Tools
+ 
+
+- Frehse, Goran, et al. "SpaceEx: Scalable verification of hybrid systems." Computer Aided Verification. Springer Berlin/Heidelberg, 2011. [Pre-print here](https://s3.amazonaws.com/academia.edu.documents/30838603/10.1.1.225.5321.pdf?AWSAccessKeyId=AKIAIWOWYYGZ2Y53UL3A&Expires=1511186660&Signature=MwOZ%2FqNqAa5S54lZXRECHyLx27w%3D&response-content-disposition=inline%3B%20filename%3DSpaceEx_Scalable_verification_of_hybrid.pdf).
+
+```latex
+@inproceedings{frehse2011spaceex,
+  author    = {Goran Frehse and
+               Colas Le Guernic and
+               Alexandre Donz{\'{e}} and
+               Scott Cotton and
+               Rajarshi Ray and
+               Olivier Lebeltel and
+               Rodolfo Ripado and
+               Antoine Girard and
+               Thao Dang and
+               Oded Maler},
+  @editor    = {Ganesh Gopalakrishnan and
+               Shaz Qadeer},
+  title     = {{SpaceEx}: Scalable Verification of Hybrid Systems},
+  booktitle = {{CAV}},
+  @series    = {LNCS},
+  @volume    = {6806},
+  pages     = {379--395},
+  publisher = {Springer},
+  year      = {2011},
+  @url       = {https://@doi.org/10.1007/978-3-642-22110-1_30},
+  @doi       = {10.1007/978-3-642-22110-1_30}
+}
+```
