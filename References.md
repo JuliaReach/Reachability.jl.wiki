@@ -28,3 +28,22 @@
   @doi       = {10.1007/978-3-642-22110-1_30}
 }
 ```
+
+## Polyhedral approximations
+
+- [Lotov, Alexander Vladimirovich, and Alexis I. Pospelov.](#lotov) ["The modified method of refined bounds for polyhedral approximation of convex polytopes."](https://link.springer.com/article/10.1134%2FS0965542508060055?LI=true) Computational Mathematics and Mathematical Physics 48.6 (2008): 933-941.
+
+```latex
+@article{lotov2008modified,
+  author    = {Lotov, Alexander Vladimirovich and Pospelov, Alexis I},
+  title     = {The modified method of refined bounds for polyhedral approximation of convex polytopes},
+  journal   = {Computational Mathematics and Mathematical Physics},
+  volume    = {48},
+  number    = {6},
+  pages     = {933--941},
+  year      = {2008},
+  publisher = {Springer},
+  @url       = {https://@doi.org/10.1134/S0965542508060055},
+  @doi       = {10.1134/S0965542508060055}
+}
+```
