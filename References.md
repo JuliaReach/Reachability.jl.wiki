@@ -52,3 +52,8 @@ Keywords: reachability analysis, safety verification, linear time-invariant syst
   @doi       = {10.1134/S0965542508060055}
 }
 ```
+
+## Theses
+
+- Althoff, M. (2010). [Reachability analysis and its application to the safety assessment of autonomous cars (Doctoral dissertation, Technische Universität München).](https://mediatum.ub.tum.de/doc/963752/642175.pdf)
+
