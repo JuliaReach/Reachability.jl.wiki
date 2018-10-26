@@ -55,6 +55,8 @@ Keywords: reachability analysis, safety verification, linear time-invariant syst
 
 ## Theses
 
-- Althoff, M. (2010). [Reachability analysis and its application to the safety assessment of autonomous cars (Doctoral dissertation, Technische Universität München).](https://mediatum.ub.tum.de/doc/963752/642175.pdf)
 - Kekatos, N. (2018). Formal Verification of Cyber-Physical Systems in the Industrial Model-Based Design Process. Univ. Grenoble Alpes.
+- Althoff, M. (2010). [Reachability analysis and its application to the safety assessment of autonomous cars (Doctoral dissertation, Technische Universität München).](https://mediatum.ub.tum.de/doc/963752/642175.pdf)
+- Xin Chen (2015). [Reachability Analysis of Non-Linear Hybrid Systems Using Taylor Models](https://www.cs.colorado.edu/~xich8622/papers/thesis.pdf). RWTH Aachen University, 2015. 
+
 
