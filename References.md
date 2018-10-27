@@ -16,9 +16,9 @@ Keywords: reachability analysis, safety verification, linear time-invariant syst
 
 ## Theses
 
-- Kekatos, Nikolaos (2018). Formal Verification of Cyber-Physical Systems in the Industrial Model-Based Design Process. Univ. Grenoble Alpes.
+- Nikolaos Kekatos (2018). Formal Verification of Cyber-Physical Systems in the Industrial Model-Based Design Process. Univ. Grenoble Alpes.
 - Christian Schilling (2018). [Fundamental techniques for the scalable analysis of systems](https://d-nb.info/1167683021/34). University of Freiburg.
 - Alexandre Rocca (2018). [Formal methods for modelling and validation of biological models](http://www-verimag.imag.fr/~rocca/publi/these-old.pdf). Univ. Grenoble Alpes.
 - Xin Chen (2015). [Reachability Analysis of Non-Linear Hybrid Systems Using Taylor Models](https://www.cs.colorado.edu/~xich8622/papers/thesis.pdf). RWTH Aachen University, 2015. 
-- Althoff, Matthias (2010). [Reachability analysis and its application to the safety assessment of autonomous cars (Doctoral dissertation, Technische Universität München).](https://mediatum.ub.tum.de/doc/963752/642175.pdf)
+- Matthias Althoff (2010). [Reachability analysis and its application to the safety assessment of autonomous cars (Doctoral dissertation, Technische Universität München).](https://mediatum.ub.tum.de/doc/963752/642175.pdf)
 
