@@ -24,4 +24,4 @@ Keywords: reachability analysis, safety verification, linear time-invariant syst
 - Matthias Althoff. [Reachability analysis and its application to the safety assessment of autonomous cars (Doctoral dissertation, Technische Universität München).](https://mediatum.ub.tum.de/doc/963752/642175.pdf). 2010.
 - Thao Dang. [Verification and Synthesis of Hybrid Systems.](https://tel.archives-ouvertes.fr/tel-00006738). VERIMAG.
 - Antoine Girard. [Analyse Algorithmique des Systèmes Hybrides](https://tel.archives-ouvertes.fr/tel-00007064). 2004. LMC - IMAG - Laboratoire de Modélisation et Calcul.
-
+- Colas Le Guernic. [Reachability Analysis of Hybrid Systems with Linear Continuous Dynamics.](https://tel.archives-ouvertes.fr/tel-00422569v2). VERIMAG - IMAG. 2009.
