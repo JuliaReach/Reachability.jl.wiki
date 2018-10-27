@@ -29,3 +29,13 @@ Keywords: reachability analysis, safety verification, linear time-invariant syst
 - Antoine Girard. [Analyse Algorithmique des Systèmes Hybrides](https://tel.archives-ouvertes.fr/tel-00007064). 2004. LMC - IMAG - Laboratoire de Modélisation et Calcul.
 - Colas Le Guernic. [Reachability Analysis of Hybrid Systems with Linear Continuous Dynamics.](https://tel.archives-ouvertes.fr/tel-00422569v2). VERIMAG - IMAG. 2009.
 - Nacim Meslem. [Atteignabilité hybride des systèmes dynamiques continus par analyse par intervalles : application à l’estimation ensembliste](https://tel.archives-ouvertes.fr/tel-00461673). Centre d'Etudes et Recherches en Thermique, Environnement et Systèmes, Créteil.
+
+---
+
+Para ordenar:
+
+- http://www.theses.fr/2007REN1S103
+- http://www.theses.fr/s155371
+- http://www.theses.fr/2011CERG0516
+- http://www.theses.fr/2008CERG0377
+- http://www.theses.fr/2002GRE10092
