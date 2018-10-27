@@ -39,3 +39,4 @@ Para ordenar:
 - http://www.theses.fr/2011CERG0516
 - http://www.theses.fr/2008CERG0377
 - http://www.theses.fr/2002GRE10092
+- http://www.theses.fr/2012EPXX0084
