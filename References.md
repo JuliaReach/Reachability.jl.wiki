@@ -18,6 +18,8 @@ Keywords: reachability analysis, safety verification, linear time-invariant syst
 
 ## Theses
 
+- Hao Ren. [Model-based compositional verification approaches and tools development for
+cyber-physical systems.](https://lib.dr.iastate.edu/etd/16444/). Iowa State University. 2018.
 - Nikolaos Kekatos. Formal Verification of Cyber-Physical Systems in the Industrial Model-Based Design Process. Univ. Grenoble Alpes. 2018.
 - Christian Schilling. [Fundamental techniques for the scalable analysis of systems](https://d-nb.info/1167683021/34). University of Freiburg. 2018.
 - Alexandre Rocca. [Formal methods for modelling and validation of biological models](http://www-verimag.imag.fr/~rocca/publi/these-old.pdf). Univ. Grenoble Alpes. 2018.
