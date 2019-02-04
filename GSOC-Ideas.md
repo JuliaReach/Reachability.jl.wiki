@@ -1,4 +1,4 @@
-## On-the-fly Composition for Reachability Analysis of Large-Scale Systems
+## On-the-fly Composition for Reachability of Large-Scale Systems
 
 https://dl.acm.org/citation.cfm?id=2883826&dl=ACM&coll=DL
 https://drive.google.com/file/d/0By5Nhm0s_V1cUmE5UUdaV044NlE/view
