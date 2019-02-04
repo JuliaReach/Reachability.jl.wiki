@@ -1,5 +1,11 @@
 ## On-the-fly Composition for Reachability of Large-Scale Systems
 
+Recommended Skills: 
+
+Expected Results:
+
+Mentors: 
+
 https://dl.acm.org/citation.cfm?id=2883826&dl=ACM&coll=DL
 
 https://drive.google.com/file/d/0By5Nhm0s_V1cUmE5UUdaV044NlE/view
@@ -8,7 +14,15 @@ http://spaceex.imag.fr/sites/default/files/introduction_to_spaceex_0.pdf
 
 https://ths.rwth-aachen.de/wp-content/uploads/sites/4/technical-report.pdf
 
+
+
 ## Hybrid Systems Interface to Simulink Models
+
+Recommended Skills: 
+
+Expected Results:
+
+Mentors: 
 
 https://github.com/nikos-kekatos/SL2SX
 
@@ -20,9 +34,22 @@ https://drive.google.com/file/d/0By5Nhm0s_V1cX0RMMEIyT2hRTVU/view
 
 TIRA: Toolbox for Interval Reachability Analysis, by Pierre-Jean Meyer, Alex Devonport and Murat Arcak 
 
+Recommended Skills: 
+
+Expected Results:
+
+Mentors: 
+
 ## Reachability of Linear Partial Differential Equations
 
 http://stanleybak.com/papers/tran2018adhs.pdf
+
+Recommended Skills: 
+
+Expected Results:
+
+Mentors: 
+
 
 ## Improve Efficiency of Lazy Intersections
 
