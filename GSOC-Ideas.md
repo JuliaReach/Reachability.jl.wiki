@@ -1,4 +1,4 @@
-## On-the-fly Composition for Reachability of Large-Scale Systems
+## Newtorks of Hybrid Systems
 
 Recommended Skills: 
 
@@ -13,8 +13,6 @@ https://drive.google.com/file/d/0By5Nhm0s_V1cUmE5UUdaV044NlE/view
 http://spaceex.imag.fr/sites/default/files/introduction_to_spaceex_0.pdf
 
 https://ths.rwth-aachen.de/wp-content/uploads/sites/4/technical-report.pdf
-
-
 
 ## Hybrid Systems Interface to Simulink Models
 
@@ -54,4 +52,19 @@ Mentors:
 ## Improve Efficiency of Lazy Intersections
 
 https://www.sciencedirect.com/science/article/pii/S1474667015371809
+
+Recommended Skills: 
+
+Expected Results:
+
+Mentors: 
+
+## Reachability of Differential-Algebraic Equations
+
+Recommended Skills: 
+
+Expected Results:
+
+Mentors: 
+
 
