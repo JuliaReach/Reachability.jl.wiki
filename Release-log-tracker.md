@@ -10,13 +10,14 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 
 #### Bug fixes
 
-* 
+* fixed behavior of `LazyDiscretePost`'s option `:lazy_R⋂G` and added option `:lazy_A⌜R⋂G⌟` for the old behavior ([#459](https://github.com/JuliaReach/Reachability.jl/pull/459))
 
 #### Enhancements
 
+* allow to disable the `max_jumps` option and disable it by default ([#456](https://github.com/JuliaReach/Reachability.jl/pull/456))
+
 #### Other
 
-* Refactoring work ([#430](https://github.com/JuliaReach/Reachability.jl/pull/430), [#432](https://github.com/JuliaReach/Reachability.jl/pull/432))
-* New page in the documentation about works citing JuliaReach related packages ([#428](https://github.com/JuliaReach/Reachability.jl/pull/428)), and another one with publications of repeatability evaluations or algorithms ([#426](https://github.com/JuliaReach/Reachability.jl/pull/426))
-* We now use the `AbstractMap` interface from `MathematicalSystems` for transitions (guards/assignmens) of hybrid automaton models ([#439](https://github.com/JuliaReach/Reachability.jl/pull/439))
-* Allow to disable the `max_jumps` option and disable it by default ([#456](https://github.com/JuliaReach/Reachability.jl/pull/456))
+* refactoring work ([#430](https://github.com/JuliaReach/Reachability.jl/pull/430), [#432](https://github.com/JuliaReach/Reachability.jl/pull/432))
+* new page in the documentation about works citing JuliaReach related packages ([#428](https://github.com/JuliaReach/Reachability.jl/pull/428)), and another one with publications of repeatability evaluations or algorithms ([#426](https://github.com/JuliaReach/Reachability.jl/pull/426))
+* We now use the `AbstractMap` interface from `MathematicalSystems` for transitions (guards/assignmens) of hybrid automaton models ([#439](https://github.com/JuliaReach/Reachability.jl/pull/439), [#458](https://github.com/JuliaReach/Reachability.jl/pull/458))
