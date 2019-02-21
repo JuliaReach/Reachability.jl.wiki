@@ -6,7 +6,7 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 
 #### Features
 
-*
+* added (rudimentary) support to check properties for hybrid systems ([#480](https://github.com/JuliaReach/Reachability.jl/pull/480))
 
 #### Bug fixes
 
