@@ -18,7 +18,7 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 
 #### Other
 
-* refactoring work ([#430](https://github.com/JuliaReach/Reachability.jl/pull/430), [#432](https://github.com/JuliaReach/Reachability.jl/pull/432)), [#493](https://github.com/JuliaReach/Reachability.jl/pull/493))
+* refactoring work ([#430](https://github.com/JuliaReach/Reachability.jl/pull/430), [#432](https://github.com/JuliaReach/Reachability.jl/pull/432), [#493](https://github.com/JuliaReach/Reachability.jl/pull/493))
 * new page in the documentation about works citing JuliaReach related packages ([#428](https://github.com/JuliaReach/Reachability.jl/pull/428)), and another one with publications of repeatability evaluations or algorithms ([#426](https://github.com/JuliaReach/Reachability.jl/pull/426))
 * We now use the `AbstractMap` interface from `MathematicalSystems` for transitions (guards/assignmens) of hybrid automaton models ([#439](https://github.com/JuliaReach/Reachability.jl/pull/439), [#458](https://github.com/JuliaReach/Reachability.jl/pull/458))
 * The options interface has changed. In particular, options specific to the continuous-post algorithm now need to be passed to the respective post operator, and the default values for some options has changed. [#464](https://github.com/JuliaReach/Reachability.jl/pull/464))
