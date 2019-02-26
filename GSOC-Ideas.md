@@ -7,6 +7,16 @@ Expected Results: Implementation of an AI2 or H of matrix coloring and automatic
 
 Mentors: Marcelo Forets and Christian Schilling.
 
+## Implement Interval-based Reachability Methods
+
+[TIRA](TIRA: Toolbox for Interval Reachability Analysis, by Pierre-Jean Meyer, Alex Devonport and Murat Arcak)
+
+Recommended Skills: 
+
+Expected Results:
+
+Mentors: Marcelo Forets.
+
 
 ---
 
@@ -40,15 +50,6 @@ https://easychair.org/publications/open/V4
 
 https://drive.google.com/file/d/0By5Nhm0s_V1cX0RMMEIyT2hRTVU/view
 
-## Implement Interval-based Reachability Methods
-
-TIRA: Toolbox for Interval Reachability Analysis, by Pierre-Jean Meyer, Alex Devonport and Murat Arcak 
-
-Recommended Skills: 
-
-Expected Results:
-
-Mentors: 
 
 ## Reachability of Linear Partial Differential Equations
 
@@ -59,7 +60,6 @@ Recommended Skills:
 Expected Results:
 
 Mentors: 
-
 
 
 ## Reachability of Differential-Algebraic Equations
