@@ -1,3 +1,15 @@
+## Scalable Verification of Neural Networks Using Zonotopes
+
+
+Recommended Skills: 
+
+Expected Results: Implementation of an AI2 or H of matrix coloring and automatic sparsity detection employing the set-based utilities from `LazySets.jl`.
+
+Mentors: Marcelo Forets and Christian Schilling.
+
+
+---
+
 ## Newtorks of Hybrid Systems
 
 Recommended Skills: 
@@ -49,15 +61,6 @@ Expected Results:
 Mentors: 
 
 
-## Improve Efficiency of Lazy Intersections
-
-https://www.sciencedirect.com/science/article/pii/S1474667015371809
-
-Recommended Skills: 
-
-Expected Results:
-
-Mentors: 
 
 ## Reachability of Differential-Algebraic Equations
 
