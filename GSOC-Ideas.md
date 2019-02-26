@@ -3,7 +3,7 @@
 
 Recommended Skills: 
 
-Expected Results: Implementation of an AI2 or H of matrix coloring and automatic sparsity detection employing the set-based utilities from `LazySets.jl`.
+Expected Results: Implementation of an AI2 employing the set-based utilities from `LazySets.jl`.
 
 Mentors: Marcelo Forets and Christian Schilling.
 
