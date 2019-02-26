@@ -1,15 +1,3 @@
-## Zonotope-based Neural Network Verification
-
-Zonotopes are representations of extended use in set-based reachability analysis of dynamical systems, since linear transformations and Minkowski sums can be computed efficiently. However, they are are not closed under the intersection with a guard set hence it is needed to overappproximate the intersection with another other set type such as a polytope.
-
-This project proposes to implement [AI2: Safety and Robustness Certification of Neural Networks with Abstract Interpretation](https://ieeexplore.ieee.org/document/8418593) employing [LazySets.jl](https://github.com/JuliaReach/LazySets.jl) to combine different set representations and operations between them. 
-
-*Recommended Skills:* Basic background on convex geometry and a taste for writing efficient code. 
-
-*Expected Results:* A working, efficient and documented implementation of AI2 using a combination of zonotopes and polytopes.
-
-*Mentors:* Marcelo Forets and Christian Schilling.
-
 ## Implement Interval-based Reachability Methods
 
 [TIRA](TIRA: Toolbox for Interval Reachability Analysis, by Pierre-Jean Meyer, Alex Devonport and Murat Arcak)
