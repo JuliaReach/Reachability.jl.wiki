@@ -5,11 +5,11 @@ Zonotopes are representations of extended use in set-based analysis, since linea
 
 Zonotopes provide a very good middle ground between hyperrectangular approximations and general polyhedral approximations in terms of performance and accuracy. Applications of this project are the verification of hybrid dynamical systems (see [juliareach.org](juliareach.org)) and in neural network verification (see [AI2](https://ieeexplore.ieee.org/document/8418593) and [NeuralVerification.jl](https://github.com/sisl/NeuralVerification.jl) project).
 
-*Recommended Skills:* Basic knowledge on convex geometry and polyhedral computations is preferred but can be learned along the way. A taste for writing efficient code. 
+**Recommended Skills:** Basic knowledge on convex geometry and polyhedral computations is preferred but can be learned along the way. A taste for writing efficient code. 
 
-*Expected Results:* Some possibilities are: overapproximation of zonotopes with polytopes, zonotope-polytope intersections, order reduction metods, Minkowski difference of zonotopes.
+**Expected Results:** Some possibilities are: overapproximation of zonotopes with polytopes, zonotope-polytope intersections, order reduction metods, Minkowski difference of zonotopes.
 
-*Mentors:* [Marcelo Forets](http://github.com/mforets) and [Christian Schilling](https://github.com/schillic).
+**Mentors:** [Marcelo Forets](http://github.com/mforets) and [Christian Schilling](https://github.com/schillic).
 
 ## Implement Interval-based Reachability Methods
 
