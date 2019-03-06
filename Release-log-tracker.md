@@ -11,6 +11,7 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 #### Bug fixes
 
 * fixed behavior of `LazyDiscretePost`'s option `:lazy_R⋂G` and added option `:lazy_A⌜R⋂G⌟` for the old behavior ([#459](https://github.com/JuliaReach/Reachability.jl/pull/459))
+* 
 
 #### Enhancements
 
@@ -24,3 +25,8 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 * The options interface has changed. In particular, options specific to the continuous-post algorithm now need to be passed to the respective post operator, and the default values for some options has changed. ([#464](https://github.com/JuliaReach/Reachability.jl/pull/464))
 * The `Properties` module has become a standalone module. We renamed the property types and a method (`check_property` → `check`). `Conjunction`/`Disjunction` types have been added. `LinearConstraintProperty` has been removed as it can be imitated by a combination of the other property types. ([#493](https://github.com/JuliaReach/Reachability.jl/pull/493), [#494](https://github.com/JuliaReach/Reachability.jl/pull/494), [#497](https://github.com/JuliaReach/Reachability.jl/pull/497))
 * The options for the `BFFPSV` algorithm have changed. For overapproximation during decomposition and iteration, we now use a unified option `:block_options`. This synchronizes the code with recent corresponding changes in `LazySets`. ([#505](https://github.com/JuliaReach/Reachability.jl/pull/505))
+* Overhaul in `discretize.jl` ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
+
+#### Breaking changes
+
+* `ContinuousSystem` and `DiscreteSystem` constructors are removed; use constructors from MathematicalSystems types ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
