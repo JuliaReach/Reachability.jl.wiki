@@ -3,7 +3,7 @@
 
 Zonotopes are representations of extended use in set-based reachability analysis of dynamical systems, since linear transformations and Minkowski sums can be computed efficiently. However, they are are not closed under intersections. In the literature there exist different alternatives for overapproximation of zonotopes intersections with other set types. The set library `LazySets.jl` already offers support for zonotopes but lacks some of these methods.
 
-Applications of this project are in reachability analysis of hybrid systems (see [juliareach.org](juliareach.org)) and an efficient implementation [AI2: Safety and Robustness Certification of Neural Networks with Abstract Interpretation](https://ieeexplore.ieee.org/document/8418593) employing [LazySets.jl](https://github.com/JuliaReach/LazySets.jl) (see [NeuralVerif](https://github.com/sisl/NeuralVerification.jl)).
+Applications of this project are in verification of hybrid dynamical systems (see [juliareach.org](juliareach.org)) and in verification of neural networks [AI2](https://ieeexplore.ieee.org/document/8418593) employing [LazySets.jl](https://github.com/JuliaReach/LazySets.jl) (see [NeuralVerif](https://github.com/sisl/NeuralVerification.jl)).
 
 *Recommended Skills:* A background on convex geometry and a taste for writing efficient code. 
 
