@@ -7,7 +7,7 @@ Applications of this project are in verification of hybrid dynamical systems (se
 
 *Recommended Skills:* A background on convex geometry and a taste for writing efficient code. 
 
-*Expected Results:* Some possibilities are: overapproximation of zonotope intersections, order reduction metods, Minkowski difference of zonotopes.
+*Expected Results:* Some possibilities are: overapproximation of zonotopes with polytopes, zonotope-polytope intersections, order reduction metods, Minkowski difference of zonotopes.
 
 *Mentors:* Marcelo Forets and Christian Schilling.
 
