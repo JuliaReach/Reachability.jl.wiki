@@ -1,13 +1,13 @@
 
 ## Computational methods using zonotopes
 
-Zonotopes are representations of extended use in set-based analysis, since linear transformations and Minkowski sums can be computed efficiently. However, they are are not closed under intersections. In the literature there exist different alternatives for overapproximation of zonotopes intersections with other set types. The set library `LazySets.jl` already offers support for zonotopes but lacks some of the state-of-the-art methods.
+Zonotopes are representations of extended use in set-based analysis, since linear transformations and Minkowski sums can be computed efficiently. However, they are are not closed under intersections. In the literature there exist different alternatives for overapproximation of zonotopes intersections with other set types. The set library `LazySets.jl` already offers support for zonotopes but lacks some of the state-of-the-art methods for zonotopes and operations between them.
 
 Applications of this project are in verification of hybrid dynamical systems (see [juliareach.org](juliareach.org)) and in verification of neural networks [AI2](https://ieeexplore.ieee.org/document/8418593) employing [LazySets.jl](https://github.com/JuliaReach/LazySets.jl) (see [NeuralVerif](https://github.com/sisl/NeuralVerification.jl)).
 
 *Recommended Skills:* A background on convex geometry and a taste for writing efficient code. 
 
-*Expected Results:* Zonotope intersections and operations between them. Some possibilities are: order reduction metods, zonotope intersections, Minkowski difference of zonotopes.  
+*Expected Results:* Some possibilities are: overapproximation of zonotope intersections, order reduction metods, Minkowski difference of zonotopes.
 
 *Mentors:* Marcelo Forets and Christian Schilling.
 
