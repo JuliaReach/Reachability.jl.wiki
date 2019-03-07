@@ -16,6 +16,7 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 #### Enhancements
 
 * allow to disable the `max_jumps` option and disable it by default ([#456](https://github.com/JuliaReach/Reachability.jl/pull/456))
+* allow using a `U::LazySet` for the input set of systems; it is equivalent to `ConstantInput(U)` ([#526](https://github.com/JuliaReach/Reachability.jl/pull/526))
 
 #### Other
 
