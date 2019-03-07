@@ -26,6 +26,7 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 * The `Properties` module has become a standalone module. We renamed the property types and a method (`check_property` → `check`). `Conjunction`/`Disjunction` types have been added. `LinearConstraintProperty` has been removed as it can be imitated by a combination of the other property types. ([#493](https://github.com/JuliaReach/Reachability.jl/pull/493), [#494](https://github.com/JuliaReach/Reachability.jl/pull/494), [#497](https://github.com/JuliaReach/Reachability.jl/pull/497))
 * The options for the `BFFPSV` algorithm have changed. For overapproximation during decomposition and iteration, we now use a unified option `:block_options`. This synchronizes the code with recent corresponding changes in `LazySets`. ([#505](https://github.com/JuliaReach/Reachability.jl/pull/505))
 * Overhaul `discretize.jl` ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
+* `inout_map` now uses the concrete projection of half-spaces and hpolyhedron from LazySets for property checking ([#525](https://github.com/JuliaReach/Reachability.jl/pull/525))
 
 #### Breaking changes
 
