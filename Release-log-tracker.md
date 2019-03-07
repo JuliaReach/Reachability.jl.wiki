@@ -30,4 +30,4 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 
 #### Breaking changes
 
-* `ContinuousSystem` and `DiscreteSystem` constructors are removed; use constructors from MathematicalSystems types ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
+* `ContinuousSystem` and `DiscreteSystem` constructors are removed; use constructors from MathematicalSystems types instead ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
