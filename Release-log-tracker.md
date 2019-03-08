@@ -7,7 +7,7 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 #### Features
 
 * added (rudimentary) support to check properties for hybrid systems ([#480](https://github.com/JuliaReach/Reachability.jl/pull/480), [#500](https://github.com/JuliaReach/Reachability.jl/pull/500))
-
+* added a new option to discretize using concrete operations on zonotopes ([#528](https://github.com/JuliaReach/Reachability.jl/pull/528))
 #### Bug fixes
 
 * fixed behavior of `LazyDiscretePost`'s option `:lazy_R⋂G` and added option `:lazy_A⌜R⋂G⌟` for the old behavior ([#459](https://github.com/JuliaReach/Reachability.jl/pull/459))
