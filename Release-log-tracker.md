@@ -21,14 +21,16 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 #### Other
 
 * refactoring work ([#430](https://github.com/JuliaReach/Reachability.jl/pull/430), [#432](https://github.com/JuliaReach/Reachability.jl/pull/432))
-* new page in the documentation about works citing JuliaReach related packages ([#428](https://github.com/JuliaReach/Reachability.jl/pull/428)), and another one with publications of repeatability evaluations or algorithms ([#426](https://github.com/JuliaReach/Reachability.jl/pull/426))
+* new page in the documentation about works citing `JuliaReach` related packages ([#428](https://github.com/JuliaReach/Reachability.jl/pull/428)), and another one with publications of repeatability evaluations or algorithms ([#426](https://github.com/JuliaReach/Reachability.jl/pull/426))
 * We now use the `AbstractMap` interface from `MathematicalSystems` for transitions (guards/assignmens) of hybrid automaton models ([#439](https://github.com/JuliaReach/Reachability.jl/pull/439), [#458](https://github.com/JuliaReach/Reachability.jl/pull/458))
 * The options interface has changed. In particular, options specific to the continuous-post algorithm now need to be passed to the respective post operator, and the default values for some options has changed. ([#464](https://github.com/JuliaReach/Reachability.jl/pull/464))
 * The `Properties` module has become a standalone module. We renamed the property types and a method (`check_property` → `check`). `Conjunction`/`Disjunction` types have been added. `LinearConstraintProperty` has been removed as it can be imitated by a combination of the other property types. ([#493](https://github.com/JuliaReach/Reachability.jl/pull/493), [#494](https://github.com/JuliaReach/Reachability.jl/pull/494), [#497](https://github.com/JuliaReach/Reachability.jl/pull/497))
 * The options for the `BFFPSV` algorithm have changed. For overapproximation during decomposition and iteration, we now use a unified option `:block_options`. This synchronizes the code with recent corresponding changes in `LazySets`. ([#505](https://github.com/JuliaReach/Reachability.jl/pull/505))
 * Overhaul `discretize.jl` ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
 * `inout_map` now uses the concrete projection of half-spaces and hpolyhedron from LazySets for property checking ([#525](https://github.com/JuliaReach/Reachability.jl/pull/525))
+* decomposition for one-block partitions is now only skipped if the option `:block_options_init` is set to `LinearMap` in addition ([#534](https://github.com/JuliaReach/Reachability.jl/pull/534))
 
 #### Breaking changes
 
 * `ContinuousSystem` and `DiscreteSystem` constructors are removed; use constructors from MathematicalSystems types instead ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
+* see the section **Other** above for more refactoring-related changes
