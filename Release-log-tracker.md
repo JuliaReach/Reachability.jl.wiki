@@ -8,10 +8,12 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 
 * added (rudimentary) support to check properties for hybrid systems ([#480](https://github.com/JuliaReach/Reachability.jl/pull/480), [#500](https://github.com/JuliaReach/Reachability.jl/pull/500))
 * added a new option to discretize using concrete operations on zonotopes ([#528](https://github.com/JuliaReach/Reachability.jl/pull/528))
+
 #### Bug fixes
 
 * fixed behavior of `LazyDiscretePost`'s option `:lazy_R⋂G` and added option `:lazy_A⌜R⋂G⌟` for the old behavior ([#459](https://github.com/JuliaReach/Reachability.jl/pull/459))
 * fixed bloating for systems without inputs in the approximation model that uses interpolation (former `assume_homogeneous` option) ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
+* `BFFPSV18` (continuous-post operator) now returns the input options (instead of an internal representation) ([#539](https://github.com/JuliaReach/Reachability.jl/pull/539))
 
 #### Enhancements
 
