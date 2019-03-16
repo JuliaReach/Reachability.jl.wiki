@@ -14,6 +14,7 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 * fixed behavior of `LazyDiscretePost`'s option `:lazy_R⋂G` and added option `:lazy_A⌜R⋂G⌟` for the old behavior ([#459](https://github.com/JuliaReach/Reachability.jl/pull/459))
 * fixed bloating for systems without inputs in the approximation model that uses interpolation (former `assume_homogeneous` option) ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
 * `BFFPSV18` (continuous-post operator) now returns the input options (instead of an internal representation) ([#539](https://github.com/JuliaReach/Reachability.jl/pull/539))
+* fixed crash in error message ([#546](https://github.com/JuliaReach/Reachability.jl/pull/546))
 
 #### Enhancements
 
