@@ -8,6 +8,7 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 
 * added (rudimentary) support to check properties for hybrid systems ([#480](https://github.com/JuliaReach/Reachability.jl/pull/480), [#500](https://github.com/JuliaReach/Reachability.jl/pull/500))
 * added a new option to discretize using concrete operations on zonotopes ([#528](https://github.com/JuliaReach/Reachability.jl/pull/528))
+* `Inf` as time horizon is now supported ([#549](https://github.com/JuliaReach/Reachability.jl/pull/549))
 
 #### Bug fixes
 
