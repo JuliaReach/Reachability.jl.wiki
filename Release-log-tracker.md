@@ -36,6 +36,7 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 * Overhaul `discretize.jl` ([#503](https://github.com/JuliaReach/Reachability.jl/pull/503))
 * `inout_map` now uses the concrete projection of half-spaces and hpolyhedron from LazySets for property checking ([#525](https://github.com/JuliaReach/Reachability.jl/pull/525))
 * decomposition for one-block partitions is now only skipped if the option `:block_options_init` is set to `LinearMap` in addition ([#534](https://github.com/JuliaReach/Reachability.jl/pull/534))
+* the `invariant` argument is removed from the continuous post; instead it is read from the stateset of the dynamical system in each mode ([#551](https://github.com/JuliaReach/Reachability.jl/pull/551))
 
 #### Breaking changes
 
