@@ -10,7 +10,9 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 * added a new option to discretize using concrete operations on zonotopes ([#528](https://github.com/JuliaReach/Reachability.jl/pull/528))
 * `Inf` as time horizon is now supported ([#549](https://github.com/JuliaReach/Reachability.jl/pull/549))
 * added clustering option `:none_oa` which does not cluster but still overapproximates ([#555](https://github.com/JuliaReach/Reachability.jl/pull/555))
+* accept affine continuous systems without inputs ([#560](https://github.com/JuliaReach/Reachability.jl/pull/560))
 
+ 
 #### Bug fixes
 
 * fixed behavior of `LazyDiscretePost`'s option `:lazy_R⋂G` and added option `:lazy_A⌜R⋂G⌟` for the old behavior ([#459](https://github.com/JuliaReach/Reachability.jl/pull/459))
