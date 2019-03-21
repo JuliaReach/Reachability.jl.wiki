@@ -11,8 +11,9 @@ This release dropped compatibility with pre-v1.0 versions of Julia ([#431](https
 * `Inf` as time horizon is now supported ([#549](https://github.com/JuliaReach/Reachability.jl/pull/549))
 * added clustering option `:none_oa` which does not cluster but still overapproximates ([#555](https://github.com/JuliaReach/Reachability.jl/pull/555))
 * accept affine continuous systems without inputs ([#560](https://github.com/JuliaReach/Reachability.jl/pull/560))
+* added new continuous-post algorithm: `GLGM06` ([#531](https://github.com/JuliaReach/Reachability.jl/pull/531))
+* added new continuous-post algorithm: `TMJets` ([#537](https://github.com/JuliaReach/Reachability.jl/pull/537))
 
- 
 #### Bug fixes
 
 * fixed behavior of `LazyDiscretePost`'s option `:lazy_R⋂G` and added option `:lazy_A⌜R⋂G⌟` for the old behavior ([#459](https://github.com/JuliaReach/Reachability.jl/pull/459))
