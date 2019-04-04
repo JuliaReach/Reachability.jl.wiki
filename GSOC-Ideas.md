@@ -24,7 +24,7 @@ This project aims at further developing algorithmic applications of reachability
 
 *Expected Results:*
 
-*Mentors:* Marcelo Forets and Christian Schilling.
+**Mentors:** [Marcelo Forets](http://github.com/mforets) and [Christian Schilling](https://github.com/schillic).
 
 
 ## Bernstein Expansion using Tensor Methods
@@ -34,4 +34,4 @@ This project aims at further developing algorithmic applications of reachability
 
 *Expected Results:*
 
-*Mentors:* Marcelo Forets.
+**Mentors:** [Marcelo Forets](http://github.com/mforets).
