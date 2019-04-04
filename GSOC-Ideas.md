@@ -17,7 +17,7 @@ Zonotopes provide a very good middle ground between hyperrectangular approximati
 ## Enhancements in Reachability of Hybrid Dynamical Systems
 
 
-- Implement Interval-based Reachability Method [TIRA](TIRA: Toolbox for Interval Reachability Analysis, by Pierre-Jean Meyer, Alex Devonport and Murat Arcak)
+**Expected Results:** Some possibilities are: static hibridization, interval-based reachability (cf. [TIRA](TIRA: Toolbox for Interval Reachability Analysis, by Pierre-Jean Meyer, Alex Devonport and Murat Arcak))
 
 *Recommended Skills:*
 
