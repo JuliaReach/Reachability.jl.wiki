@@ -18,7 +18,7 @@ Zonotopes provide a very good middle ground between hyperrectangular approximati
 
 This project aims at further developing algorithmic applications of reachability analysis in Julia.
 
-**Expected Results:** Some possibilities are: static hibridization, Taylor-model based methods, interval-based reachability (cf. [TIRA](TIRA: Toolbox for Interval Reachability Analysis, by Pierre-Jean Meyer, Alex Devonport and Murat Arcak)).
+**Expected Results:** Some possibilities are: static hibridization, Taylor-model based methods, interval-based reachability (see [TIRA](https://arxiv.org/abs/1902.05204)).
 
 *Recommended Skills:*
 
