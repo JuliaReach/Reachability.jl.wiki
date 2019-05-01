@@ -3,10 +3,9 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Announcements
 
 
-
 #### Features
 
-* 
+* Accept `AfineContinuousSystem` (resp. `AffineDiscreteSystem`) in the continuous post ([#625](https://github.com/JuliaReach/Reachability.jl/pull/625))
 
 #### Bug fixes
 
