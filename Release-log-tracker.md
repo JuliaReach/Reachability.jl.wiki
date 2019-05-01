@@ -13,11 +13,11 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Enhancements
 
-*
+* Allow using template directions for overapproximation in the discrete post operator ([#627](https://github.com/JuliaReach/Reachability.jl/pull/627))
 
 #### Other
 
-* ported `validated_integ` from `TaylorModels` to Reachability ([#614](https://github.com/JuliaReach/Reachability.jl/pull/614))
+* Ported `validated_integ` from `TaylorModels` to Reachability ([#614](https://github.com/JuliaReach/Reachability.jl/pull/614))
 
 #### Breaking changes
 
