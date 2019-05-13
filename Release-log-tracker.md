@@ -3,13 +3,17 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Announcements
 
 
+#### Breaking changes
+
+* Removed symbol arguments for the overapproximation option with template directions (e.g., `:box`) ([#633](https://github.com/JuliaReach/Reachability.jl/pull/633))
+
 #### Features
 
 * Accept `AfineContinuousSystem` (resp. `AffineDiscreteSystem`) in the continuous post ([#625](https://github.com/JuliaReach/Reachability.jl/pull/625))
 
 #### Bug fixes
 
-* 
+* Fixed a case where the `:overapproximation` option was ignored by the `LazyDiscretePost` operator ([#633](https://github.com/JuliaReach/Reachability.jl/pull/633))
 
 #### Enhancements
 
@@ -18,7 +22,3 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Other
 
 * Ported `validated_integ` from `TaylorModels` to Reachability ([#614](https://github.com/JuliaReach/Reachability.jl/pull/614))
-
-#### Breaking changes
-
-* 
