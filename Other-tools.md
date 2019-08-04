@@ -1,11 +1,15 @@
 |Name|Web|Description|
 |---|---|-----|
-|HyST|https://github.com/verivital/hyst|HyST: A Source Transformation and Translation Tool for Hybrid Automaton Models|
 |Ariadne|||
-| CORA|||
+|C2E2||
+|CORA|||
+|CORA/SX|||
 |DynIbex|||
 |Flow*||
+|HyDRA|||
+|Hylaa|||
+|Hylaa-Continuous|||
+|HyST|https://github.com/verivital/hyst|HyST: A Source Transformation and Translation Tool for Hybrid Automaton Models|
 |Isabelle/HOL|||
-|C2E2||
 |SymReach|||
-|CORA/SX|||
+|XSpeed|||
