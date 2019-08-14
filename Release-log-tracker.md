@@ -15,7 +15,8 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Bug fixes
 
 * Fixed a case where the `:overapproximation` option was ignored by the `LazyDiscretePost` operator ([#633](https://github.com/JuliaReach/Reachability.jl/pull/633))
-* Fix operator norm usage in discretization ([#644](https://github.com/JuliaReach/Reachability.jl/pull/644))
+* Fixed operator norm usage in discretization ([#644](https://github.com/JuliaReach/Reachability.jl/pull/644))
+* Fixed a namespace conflict with function `update!` ([#667](https://github.com/JuliaReach/Reachability.jl/pull/667))
 
 #### Enhancements
 
