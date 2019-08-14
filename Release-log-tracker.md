@@ -20,6 +20,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Enhancements
 
 * Allow using template directions for overapproximation in the discrete post operator ([#627](https://github.com/JuliaReach/Reachability.jl/pull/627))
+* Dropped the `Compat` dependency ([#666](https://github.com/JuliaReach/Reachability.jl/pull/666))
 
 #### Other
 
