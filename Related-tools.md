@@ -21,6 +21,7 @@
 |HSolver|hybrid automata| conservative abstraction, constraint solving |[RS05]|
 |HYSDEL|discrete hybrid automata, simulation| [Bem04, Kva08]|
 |HyTech|hybrid automata, conservative abstraction, polyhedral computation|[HHWT95, HHWT97]|
+|JuliaReach||http://github.com/juliareach/|
 |KeYmaera|hybrid programs, automated theorem proving| [PQ08, Pla10]|
 |Level set toolbox|hybrid automata, level set method| [MT00, MT05]|
 |MATISSE|constrained linear systems, bisimulation abstraction, zonotope computation| [GP05]|
