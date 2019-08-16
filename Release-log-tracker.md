@@ -10,7 +10,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 #### Features
 
 * Accept `AffineContinuousSystem` (resp. `AffineDiscreteSystem`) in the continuous post ([#625](https://github.com/JuliaReach/Reachability.jl/pull/625))
-* Added a decomposed hybrid algorithm ([#641](https://github.com/JuliaReach/Reachability.jl/pull/641))
+* Added a decomposed hybrid algorithm ([#641](https://github.com/JuliaReach/Reachability.jl/pull/641), [#660](https://github.com/JuliaReach/Reachability.jl/pull/660))
 
 #### Bug fixes
 
