@@ -27,4 +27,5 @@
 |PHAVer|hybrid automata, conservative abstraction, polyhedral computation| [Fre05a, Fre05b]|
 |SpaceEx| hybrid automata with linear dynamics,   support function-based flowpipe construction|[Le 09, FLD+11]|
 |SymReach|||
+|TIRA||https://arxiv.org/pdf/1902.05204.pdf|
 |XSpeed|||
