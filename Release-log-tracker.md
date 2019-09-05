@@ -27,4 +27,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 * Ported `validated_integ` from `TaylorModels` to Reachability ([#614](https://github.com/JuliaReach/Reachability.jl/pull/614))
 * Return taylor model in `validated_integ` of `TMJets` ([#634](https://github.com/JuliaReach/Reachability.jl/pull/634))
-* Added `Project` file ([#642](https://github.com/JuliaReach/Reachability.jl/pull/642))
+* Added `Project` file ([#642](https://github.com/JuliaReach/Reachability.jl/pull/642)) 
