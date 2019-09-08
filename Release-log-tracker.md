@@ -13,7 +13,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Bug fixes
 
-* 
+* added a missing import of `SparseArrays` in `Utils` module ([#674](https://github.com/JuliaReach/Reachability.jl/pull/674))
 
 #### Enhancements
 
