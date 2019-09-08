@@ -9,7 +9,7 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Features
 
-*
+* discretize using matrix interval remainder ([#659](https://github.com/JuliaReach/Reachability.jl/pull/659))
 
 #### Bug fixes
 
