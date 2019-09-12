@@ -22,4 +22,4 @@ Here we collect the new features, bug fixes, etc. for the next release.
 
 #### Other
 
-*
+* use TaylorIntegration v0.6.0 ([#682](https://github.com/JuliaReach/Reachability.jl/pull/682))
