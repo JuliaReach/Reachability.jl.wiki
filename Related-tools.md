@@ -1,7 +1,7 @@
 |Name|Techniques|Refs|
 |---|---|-----|
 |Ariadne|hybrid automata, interval verified integration, constraint solving|[BBC+ 08]|
-|Breach||[D10](https://link.springer.com/chapter/10.1007/978-3-642-14295-6_17)|
+|Breach||[[D10](https://link.springer.com/chapter/10.1007/978-3-642-14295-6_17)]|
 |CHARON|composed agents and modes,  simulation|[AGH+00, ADE+01]|
 |CheckMate|hybrid automata, convex polyhedron-based flowpipe construction|[CK98, SRKC00]|
 |C2E2||
@@ -30,5 +30,6 @@
 |PHAVer|hybrid automata, conservative abstraction, polyhedral computation| [Fre05a, Fre05b]|
 |SpaceEx| hybrid automata with linear dynamics,   support function-based flowpipe construction|[Le 09, FLD+11]|
 |SymReach|||
+|STRONG||[[DRJ13](https://link.springer.com/chapter/10.1007/978-3-642-40196-1_13)]|
 |TIRA||https://arxiv.org/pdf/1902.05204.pdf|
 |XSpeed|||
