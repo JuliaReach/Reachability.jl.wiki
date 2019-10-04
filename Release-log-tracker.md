@@ -22,6 +22,7 @@ This version is compatible with Julia v1.2.
 
 * improved `ConcreteDiscretePost` operator ([#650](https://github.com/JuliaReach/Reachability.jl/pull/650))
 * added `AbstractReachSet` as new supertype of reach-set wrappers ([#676](https://github.com/JuliaReach/Reachability.jl/pull/676))
+* properties are now checked after taking the intersection with the invariant ([#692](https://github.com/JuliaReach/Reachability.jl/pull/692))
 
 #### Other
 
