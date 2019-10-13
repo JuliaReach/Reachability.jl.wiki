@@ -14,6 +14,6 @@ Steps:
 
 5- better docs for reachability analysis (essential)
 
-6- add these packages in the general registry
+6- PR these packages to the general Julia registry
 
 The rest of this wiki is about point 1.
