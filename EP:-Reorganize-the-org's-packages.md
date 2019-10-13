@@ -16,4 +16,4 @@ Steps:
 
 6- add these packages in the general registry
 
-The rest of this document is about point 1.
+The rest of this wiki is about point 1.
