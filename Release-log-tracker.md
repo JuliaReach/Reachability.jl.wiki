@@ -8,6 +8,7 @@ This version is compatible with Julia v1.2.
 
 * decomposing algorithms now return a `SparseReachSet` instead of a `ReachSet` ([#676](https://github.com/JuliaReach/Reachability.jl/pull/676))
 * revised projection ([#676](https://github.com/JuliaReach/Reachability.jl/pull/676))
+* continuous-post operator `TMJets` now returns a flowpipe with concrete set types to account for a change in `LazySets` ([#695](https://github.com/JuliaReach/Reachability.jl/pull/695))
 
 #### Features
 
