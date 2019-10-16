@@ -13,7 +13,7 @@ This version is compatible with Julia v1.2.
 #### Features
 
 * discretize using matrix interval remainder ([#659](https://github.com/JuliaReach/Reachability.jl/pull/659))
-* reachability algorithm for LTI systems with interval matrices using zonotopes ([#681](https://github.com/JuliaReach/Reachability.jl/pull/681))
+* reachability algorithm for LTI systems with interval matrices using zonotopes ([#681](https://github.com/JuliaReach/Reachability.jl/pull/681)) and a decomposed version thereof ([#688](https://github.com/JuliaReach/Reachability.jl/pull/688))
 
 #### Bug fixes
 
