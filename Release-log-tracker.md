@@ -14,10 +14,12 @@ This version is compatible with Julia v1.2.
 
 * discretize using matrix interval remainder ([#659](https://github.com/JuliaReach/Reachability.jl/pull/659))
 * reachability algorithm for LTI systems with interval matrices using zonotopes ([#681](https://github.com/JuliaReach/Reachability.jl/pull/681)) and a decomposed version thereof ([#688](https://github.com/JuliaReach/Reachability.jl/pull/688))
+* coordinate transformations are now properly reversed ([#689](https://github.com/JuliaReach/Reachability.jl/pull/689))
 
 #### Bug fixes
 
 * added a missing import of `SparseArrays` in `Utils` module ([#674](https://github.com/JuliaReach/Reachability.jl/pull/674))
+* fixed Schur transformation ([#689](https://github.com/JuliaReach/Reachability.jl/pull/689))
 
 #### Enhancements
 
