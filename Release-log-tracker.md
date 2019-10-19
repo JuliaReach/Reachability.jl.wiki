@@ -30,3 +30,4 @@ This version is compatible with Julia v1.2.
 #### Other
 
 * use TaylorIntegration v0.6.0 ([#682](https://github.com/JuliaReach/Reachability.jl/pull/682))
+* removed broken `@relpath` macro ([#697](https://github.com/JuliaReach/Reachability.jl/pull/697))
