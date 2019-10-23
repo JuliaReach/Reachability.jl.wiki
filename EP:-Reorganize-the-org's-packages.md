@@ -6,7 +6,7 @@ Steps:
 
 1- move set-based algorithms to `SetBasedRecurrences.jl`
 
-2- rename `Reachability.jl` to `ReachabilityAnalysis.jl`
+2- split the remaining parts into packages `MathematicalPredicates.jl` (properties), `ReachabilityBase.jl` (general infrastructure like `ReachSet`, `ReachSolution`, etc.), `HybridSystemTransformation.jl` (system normalization and simplification) and keep `Reachability.jl` only for the unification of those packages (and the definition of `solve` and the discrete-post operators) (also rename the package to `ReachabilityAnalysis.jl`)
 
 3- do `MathematicalSets.jl`
 
