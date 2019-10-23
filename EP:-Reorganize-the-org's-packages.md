@@ -11,8 +11,8 @@ Steps:
 - `MathematicalPredicates.jl` (properties), 
 - `ReachabilityBase.jl` (general infrastructure like `ReachSet`, `ReachSolution`, etc.), 
 - `HybridSystemTransformation.jl` (system normalization and simplification) 
-- and keep `Reachability.jl` only for the unification of those packages (and the definition of `solve` 
-  and the discrete-post operators) , also rename the package to `ReachabilityAnalysis.jl`
+- `ReachabilityAnalysis.jl` unification of those packages, user API (solve), finding default algorithms, 
+   handling options, discrete-post operators, transformations
 
 3- do `MathematicalSets.jl`
 
