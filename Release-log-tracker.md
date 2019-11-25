@@ -14,7 +14,8 @@ This version is compatible with Julia v1.2.
 
 #### Bug fixes
 
-* 
+* fixed error with undefined `projection_matrix` variable in projection ([#717](https://github.com/JuliaReach/Reachability.jl/pull/717))
+
 #### Enhancements
 
 * 
