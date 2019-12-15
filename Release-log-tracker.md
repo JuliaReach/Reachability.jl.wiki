@@ -6,7 +6,7 @@ This version is compatible with Julia v1.2.
 
 #### Breaking changes
 
-* 
+* Add `Flowpipe` type ([#719](https://github.com/JuliaReach/Reachability.jl/pull/719)); this changed the internal interface for algorithms and the result type `ReachSolution`
 
 #### Features
 
