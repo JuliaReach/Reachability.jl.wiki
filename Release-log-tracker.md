@@ -6,7 +6,7 @@ This version is compatible with Julia v1.2.
 
 #### Breaking changes
 
-* Add `Flowpipe` type ([#719](https://github.com/JuliaReach/Reachability.jl/pull/719)); this changed the internal interface for algorithms and the result type `ReachSolution`
+* Added `Flowpipe` type ([#719](https://github.com/JuliaReach/Reachability.jl/pull/719)); this changed the internal interface for algorithms and the result type `ReachSolution`
 
 #### Features
 
@@ -14,7 +14,7 @@ This version is compatible with Julia v1.2.
 
 #### Bug fixes
 
-*
+* Fixed property checking with `BFFPSV18` algorithm when N == 1 and using multiple blocks ([#721](https://github.com/JuliaReach/Reachability.jl/pull/721))
 
 #### Enhancements
 
