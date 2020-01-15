@@ -28,6 +28,7 @@
 |MATISSE|constrained linear systems, bisimulation abstraction, zonotope computation| [GP05]|
 |NLTOOLBOX|continuous systems, discrete polynomial systems,hybridization, Bernstein polynomial technique|[ADG07, TD13]|
 |PHAVer|hybrid automata, conservative abstraction, polyhedral computation| [Fre05a, Fre05b]|
+|[Simulate.jl](https://pbayer.github.io/Simulate.jl/dev/)|||
 |SpaceEx| hybrid automata with linear dynamics,   support function-based flowpipe construction|[Le 09, FLD+11]|
 |SymReach|||
 |STRONG||[[DRJ13](https://link.springer.com/chapter/10.1007/978-3-642-40196-1_13)]|
