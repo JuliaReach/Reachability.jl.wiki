@@ -18,7 +18,7 @@ This version is compatible with Julia v1.2.
 
 #### Enhancements
 
-* 
+* Restored compatibility with new version of `LazySets` ([#725](https://github.com/JuliaReach/Reachability.jl/pull/725))
 
 #### Other
 
