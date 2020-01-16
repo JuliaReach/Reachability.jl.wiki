@@ -1,4 +1,4 @@
-|Name|Techniques|Language|Refs|
+|Name|Techniques|References|Language|
 |---|---|-----|-----|
 |Ariadne|hybrid automata, interval verified integration, constraint solving|[BBC+ 08]|
 |Breach||[[D10](https://link.springer.com/chapter/10.1007/978-3-642-14295-6_17)]||
