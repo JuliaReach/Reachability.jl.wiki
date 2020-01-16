@@ -3,7 +3,7 @@
 |Ariadne|hybrid automata, interval verified integration, constraint solving|[BBC+ 08]|
 |Breach||[[D10](https://link.springer.com/chapter/10.1007/978-3-642-14295-6_17)]|
 |CHARON|composed agents and modes,  simulation|[AGH+00, ADE+01]|
-|CheckMate|hybrid automata, convex polyhedron-based flowpipe construction|[CK98, SRKC00]|
+|[CheckMate](https://github.com/zhihan/checkmate)|hybrid automata, convex polyhedron-based flowpipe construction|[CK98, SRKC00]|
 |C2E2||
 |[CORA](https://tumcps.github.io/CORA/)||[A15](https://mediatum.ub.tum.de/doc/1280439/file.pdf), [AG16](https://mediatum.ub.tum.de/doc/1379696/file.pdf), [AGK18](https://mediatum.ub.tum.de/doc/1454477/319586.pdf)|
 |CORA/SX|||
