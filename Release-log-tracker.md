@@ -18,7 +18,7 @@ This version is compatible with Julia v1.2.
 
 #### Enhancements
 
-* 
+* Fix typo in error messages ([#729](https://github.com/JuliaReach/Reachability.jl/pull/729))
 
 #### Other
 
