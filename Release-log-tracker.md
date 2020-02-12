@@ -6,7 +6,7 @@ This version is compatible with Julia v1.2.
 
 #### Breaking changes
 
-* 
+* Changed option `:lazy_A⌜R⋂G⌟` from `Bool` to `String` ([#621](https://github.com/JuliaReach/Reachability.jl/pull/621))
 
 #### Features
 
@@ -15,6 +15,7 @@ This version is compatible with Julia v1.2.
 #### Bug fixes
 
 * Fix `ABS07_decomposed` operator with inputs ([#737](https://github.com/JuliaReach/Reachability.jl/pull/737))
+* Overapproximate singular maps in `LazyDiscretePost` ([#621](https://github.com/JuliaReach/Reachability.jl/pull/621))
 
 #### Enhancements
 
