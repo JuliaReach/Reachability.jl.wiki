@@ -35,3 +35,6 @@
 |STRONG||[[DRJ13](https://link.springer.com/chapter/10.1007/978-3-642-40196-1_13)]||
 |TIRA||https://arxiv.org/pdf/1902.05204.pdf|Matlab|
 |XSpeed||||
+
+- https://github.com/siconos/siconos
+- https://github.com/dreossi/sapo
