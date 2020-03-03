@@ -12,7 +12,7 @@
 |dReach|hybrid automata, interval verified integration, constraint solving|[Gao12, GKC13]||
 |DynIbex||||
 |Ellipsoidal Toolbox| hybrid automaton with linear time-varying continuous dynamics, Ellipsoidal calculus|[KV06]||
-|[Flow*](https://flowstar.org/)|Taylor models||C++|
+|[Flow*](https://flowstar.org/)|Taylor models|[web](https://flowstar.org/dowloads/), [docs](https://www.cs.colorado.edu/~xich8622/manual/manual-2.0.0.pdf)|C++|
 |Flowpipes.jl||https://github.com/fireofearth/2019s-verification|Julia|
 |HyDRA||||
 |Hylaa||||
