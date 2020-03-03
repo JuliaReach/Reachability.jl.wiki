@@ -6,7 +6,7 @@ This version is compatible with Julia v1.2.
 
 #### Breaking changes
 
-* Outsource `Properties` module to new [MathematicalPredicates.jl](https://github.com/JuliaReach/MathematicalPredicates.jl) package ([#746](https://github.com/JuliaReach/Reachability.jl/pull/746))
+* Outsource `Properties` module to new [MathematicalPredicates.jl](https://github.com/JuliaReach/MathematicalPredicates.jl) package ([#746](https://github.com/JuliaReach/Reachability.jl/pull/746), [#748](https://github.com/JuliaReach/Reachability.jl/pull/748))
 
 #### Features
 
