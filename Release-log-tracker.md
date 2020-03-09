@@ -14,7 +14,7 @@ This version is compatible with Julia v1.2.
 
 #### Bug fixes
 
-* 
+* Fix usage of `SparseReachSet` in `BFFPS19` ([#750](https://github.com/JuliaReach/Reachability.jl/pull/750))
 
 #### Enhancements
 
