@@ -21,6 +21,7 @@ This version is compatible with Julia v1.2.
 #### Enhancements
 
 * Remove redundant order reduction in `GLGM06`, homogeneous case ([#756](https://github.com/JuliaReach/Reachability.jl/pull/756))
+* Bump `LazySets` ([#760](https://github.com/JuliaReach/Reachability.jl/pull/760))
 
 #### Other
 
